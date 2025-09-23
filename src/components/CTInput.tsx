@@ -45,7 +45,7 @@ const styles = StyleSheet.create({
     borderWidth: 1,
     borderColor: '#ccc',
     borderRadius: 10,
-    width: wp(40),
+    width: wp(70),
     paddingHorizontal: 15,
     fontSize: 16,
     backgroundColor: '#fff',

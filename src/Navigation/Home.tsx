@@ -43,7 +43,7 @@ source={require("../assets/d.png")}
         btnStyle={{ backgroundColor: colors.green900,
         
     width: orientation === 'portrait' ? wp(60) : wp(30),
-    height: orientation === 'portrait' ? hp(6) : hp(8),
+    height: orientation === 'portrait' ? hp(6) : hp(15),
     position: 'absolute',
     top: orientation === 'portrait' ? hp(70) : hp(75),
     right: wp(5),      // 5% distance from right edge

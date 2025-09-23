@@ -9,11 +9,13 @@ type Props = {
   btnStyle?: object;
   textStyle?: object;
   disabled?: boolean;
+  style?: object;
 };
 
 const CTButton = ({
   onPress,
   title,
+  style,
   btnStyle,
   textStyle,
   disabled,
@@ -46,7 +48,7 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     justifyContent: 'center',
     marginTop: hp(1),
-    width: wp(50),
+    width: wp(70),
     elevation: 3,
   },
   text: {
