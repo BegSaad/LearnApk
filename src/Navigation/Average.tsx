@@ -1,6 +1,6 @@
 
 import React from 'react'
-import { StyleSheet, Text, View, KeyboardAvoidingView, ScrollView, StatusBar } from 'react-native'
+import { StyleSheet, Text, View, KeyboardAvoidingView, ScrollView, StatusBar, Platform } from 'react-native'
 import CTInput from '../components/CTInput'
 import CTButton from '../components/CTButton'
 import colors from '../constants/colors'
@@ -58,7 +58,11 @@ const Average = () => {
         translucent={false}
       />
 
-      <KeyboardAvoidingView style={styles.container}>
+      <KeyboardAvoidingView style={styles.container}
+      
+        behavior={Platform.OS === 'ios' ? 'padding' : 'height'}
+  keyboardVerticalOffset={Platform.OS === 'ios' ? 0 : 20} // adjust if needed
+  >
         <ScrollView contentContainerStyle={styles.scrollContainer}
            showsVerticalScrollIndicator={false}
            showsHorizontalScrollIndicator={false}
